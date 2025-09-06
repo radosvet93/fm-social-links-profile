@@ -1,0 +1,102 @@
+@font-face {
+  font-family: 'Inter';
+  src: url('assets/fonts/Inter-VariableFont_slnt\,wght.ttf');
+}
+
+:root {
+  --color-green: hsl(75, 94%, 57%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-grey-700: hsl(0, 0%, 20%);
+  --color-grey-800: hsl(0, 0%, 12%);
+  --color-grey-900: hsl(0, 0%, 8%);
+  --font-size: 14px;
+  --font-family: 'Inter';
+  --font-weight-normal: 400;
+  --font-weight-bold: 600;
+  --font-weight-black: 700;
+}
+
+html {
+  font-size: var(--font-size);
+  font-family: var(--font-family);
+  font-weight: var(--font-weight-normal);
+  background-color: var(--color-grey-900);
+  color: var(--color-white);
+  height: 100vh;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  margin: 0;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--color-grey-800);
+  width: 20rem;
+  border-radius: 1rem;
+  padding: 3.5rem;
+}
+
+.card-image {
+  border-radius: 50%;
+  width: 6rem;
+  height: 6rem;
+  margin-bottom: 2rem;
+}
+
+.card-title {
+  font-size: 1.675rem;
+  margin: 0;
+}
+
+.card-location {
+  color: var(--color-green);
+  font-weight: var(--font-weight-black);
+}
+
+.card-description {
+  margin-bottom: 2rem;
+}
+
+.card-social-media-nav {
+  width: 100%;
+}
+
+.card-links-group {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card-link {
+  margin-bottom: 1rem;
+  background-color: var(--color-grey-700);
+  border-radius: 0.5rem;
+  transition: color 400ms, background-color 400ms;
+  font-weight: var(--font-weight-black);
+  text-align: center;
+}
+
+.card-link:hover,
+.card-link:active {
+  background-color: var(--color-green);
+  color: var(--color-grey-700);
+}
+
+.card-link:last-of-type {
+  margin-bottom: 0;
+}
+
+.card-link a {
+  color: inherit;
+  display: block;
+  padding: 1rem;
+  text-decoration: none;
+}
