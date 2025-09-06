@@ -29,8 +29,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: https://github.com/radosvet93/fm-social-links-profile/
+- Live Site URL: https://radosvet93.github.io/fm-social-links-profile/
 
 ## My process
 
